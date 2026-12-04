@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Pribadi - Ibrahim Gathan Ramadhan</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Konfigurasi Tailwind untuk Font dan Dark Mode -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        canvas: {
+                            light: '#FAF8F5',
+                            cardLight: '#FFFFFF',
+                            dark: '#141312',
+                            cardDark: '#1E1D1B',
+                        },
+                        terracotta: {
+                            50: '#FDF6F3',
+                            100: '#FAEAE3',
+                            500: '#D97757',
+                            600: '#C25E3E',
+                            700: '#A1482D',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-canvas-light dark:bg-canvas-dark text-stone-800 dark:text-stone-100 min-h-screen flex flex-col justify-between transition-colors duration-300 selection:bg-terracotta-500 selection:text-white relative overflow-x-hidden">
+
+    <!-- Dekorasi Latar Belakang Nuansa Kanvas & Garis Sketsa Halus -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-40 dark:opacity-20">
+        <!-- Lingkaran Aksen Hangat -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-200/50 dark:bg-amber-900/30 blur-3xl"></div>
+        <div class="absolute -bottom-32 -left-24 w-96 h-96 rounded-full bg-terracotta-100/70 dark:bg-terracotta-700/20 blur-3xl"></div>
+        <!-- Pola Titik Kanvas (Dot Grid) -->
+        <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="sketch-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1.2" fill="currentColor" class="text-stone-400/50 dark:text-stone-600/50" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#sketch-dots)" />
+        </svg>
+    </div>
+
+    <!-- Header / Navigasi Atas -->
+    <header class="w-full max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-2 flex justify-between items-center relative z-10">
+        <div class="flex items-center gap-2 text-stone-600 dark:text-stone-300">
+            <span class="p-2 rounded-xl bg-terracotta-50 dark:bg-stone-800 text-terracotta-600 dark:text-terracotta-500 border border-terracotta-100 dark:border-stone-700">
+                <i data-lucide="palette" class="w-5 h-5"></i>
+            </span>
+            <span class="text-sm font-semibold tracking-wide uppercase">Profil Mahasiswa</span>
+        </div>
+
+        <!-- Tombol Ganti Tema (Terang / Gelap) -->
+        <button id="theme-toggle" aria-label="Ganti Tema" class="p-2.5 rounded-xl bg-white dark:bg-canvas-cardDark border border-stone-200/80 dark:border-stone-700/80 shadow-sm hover:shadow-md hover:border-terracotta-500/50 dark:hover:border-terracotta-500/50 transition-all duration-200 flex items-center gap-2 text-sm font-medium text-stone-700 dark:text-stone-200">
+            <i id="theme-icon-sun" data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+            <i id="theme-icon-moon" data-lucide="moon" class="w-4 h-4 block dark:hidden text-stone-600"></i>
+            <span id="theme-text" class="hidden sm:inline">Mode Gelap</span>
+        </button>
+    </header>
+
+    <!-- Konten Utama: Kartu Biodata -->
+    <main class="flex-grow flex items-center justify-center px-4 sm:px-6 py-6 relative z-10">
+        <article class="w-full max-w-2xl bg-canvas-cardLight dark:bg-canvas-cardDark rounded-3xl shadow-xl shadow-stone-200/60 dark:shadow-black/40 border border-stone-200/80 dark:border-stone-800 overflow-hidden transition-all duration-300">
+            
+            <!-- Banner Artistik Atas Kartu -->
+            <div class="h-32 sm:h-40 bg-gradient-to-r from-amber-100 via-terracotta-100 to-stone-200 dark:from-stone-800 dark:via-stone-800/90 dark:to-stone-900 relative overflow-hidden">
+                <!-- Ilustrasi SVG Garis Sketsa & Kuas -->
+                <svg class="absolute right-4 bottom-2 w-40 h-32 text-terracotta-600/15 dark:text-terracotta-500/15 pointer-events-none" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 130 C 50 20, 120 140, 180 30" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 8"/>
+                    <circle cx="150" cy="50" r="35" stroke="currentColor" stroke-width="3"/>
+                    <path d="M120 110 L 170 60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                
+                <!-- Badge Artistik di Pojok Banner -->
+                <div class="absolute top-4 right-4 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-medium text-stone-700 dark:text-stone-300 flex items-center gap-1.5 border border-white/50 dark:border-stone-700/50 shadow-sm">
+                    <i data-lucide="pen-tool" class="w-3.5 h-3.5 text-terracotta-600 dark:text-terracotta-500"></i>
+                    <span>Sketchbook &amp; Kreasi</span>
+                </div>
+            </div>
+
+            <!-- Bagian Foto Profil & Identitas -->
+            <div class="px-6 sm:px-10 pb-8 sm:pb-10">
+                <!-- Foto Profil (Overlap dengan Banner) -->
+                <div class="relative -mt-16 sm:-mt-20 mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div class="relative group w-32 h-32 sm:w-36 sm:h-36 rounded-2xl p-1.5 bg-white dark:bg-canvas-cardDark shadow-lg border border-stone-200/80 dark:border-stone-700 transition-transform duration-300 hover:scale-[1.02]">
+                        <img 
+                            src="1000171182.jpg" 
+                            alt="Foto Profil Ibrahim Gathan Ramadhan" 
+                            style="width: 160px; height: 160px; object-fit: cover; object-position: 50% 15%; border-radius: 9999px;"
+                            onerror="this.onerror=null; this.src='https://placehold.co/400x400/D97757/FFFFFF?text=Ibrahim+Gathan';"
+                        >
+                        <!-- Ikon Pensil Kecil di Sudut Foto -->
+                        <div class="absolute -bottom-2 -right-2 bg-terracotta-500 text-white p-2 rounded-xl shadow-md border-2 border-white dark:border-canvas-cardDark transform group-hover:rotate-12 transition-transform duration-300" title="Hobi Menggambar">
+                            <i data-lucide="pencil" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Aksi Cepat: Salin NIM -->
+                    <div class="flex items-center gap-2 self-start sm:self-end">
+                        <button id="copy-nim-btn" class="group flex items-center gap-2 px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-terracotta-50 dark:bg-stone-800 dark:hover:bg-stone-700/80 text-stone-700 dark:text-stone-200 border border-stone-200/80 dark:border-stone-700 hover:border-terracotta-500/40 transition-all duration-200 text-sm font-medium active:scale-95">
+                            <i data-lucide="copy" class="w-4 h-4 text-terracotta-600 dark:text-terracotta-500 group-hover:scale-110 transition-transform"></i>
+                            <span>Salin NIM</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Nama Lengkap & NIM -->
+                <div class="space-y-1.5 mb-7">
+                    <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900 dark:text-white">
+                        Ibrahim Gathan Ramadhan
+                    </h1>
+                    <div class="flex flex-wrap items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <span class="inline-flex items-center gap-1.5 font-medium text-terracotta-600 dark:text-terracotta-500 bg-terracotta-50 dark:bg-terracotta-500/10 px-3 py-1 rounded-lg border border-terracotta-100 dark:border-terracotta-500/20">
+                            <i data-lucide="id-card" class="w-4 h-4"></i>
+                            NIM: <strong id="nim-value" class="font-semibold tracking-wider">2603015058</strong>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Grid Informasi Biodata (Hobi & Minat) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7">
+                    <!-- Kartu Hobi -->
+                    <div class="p-4 rounded-2xl bg-stone-50/80 dark:bg-stone-800/50 border border-stone-200/70 dark:border-stone-700/60 hover:border-terracotta-500/40 transition-colors duration-200 flex items-start gap-3.5 group">
+                        <div class="p-2.5 rounded-xl bg-amber-100/80 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400 group-hover:scale-105 transition-transform">
+                            <i data-lucide="brush" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-stone-500 mb-0.5">Hobi Utama</p>
+                            <p class="text-base font-bold text-stone-800 dark:text-stone-100">Menggambar</p>
+                            <p class="text-xs text-stone-500 dark:text-stone-400 mt-1">Menuangkan imajinasi melalui goresan garis dan sketsa.</p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Karakter / Filosofi Karya -->
+                    <div class="p-4 rounded-2xl bg-stone-50/80 dark:bg-stone-800/50 border border-stone-200/70 dark:border-stone-700/60 hover:border-terracotta-500/40 transition-colors duration-200 flex items-start gap-3.5 group">
+                        <div class="p-2.5 rounded-xl bg-terracotta-100/80 dark:bg-terracotta-500/10 text-terracotta-700 dark:text-terracotta-400 group-hover:scale-105 transition-transform">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-stone-500 mb-0.5">Prinsip Diri</p>
+                            <p class="text-base font-bold text-stone-800 dark:text-stone-100">Bermakna &amp; Berkarya</p>
+                            <p class="text-xs text-stone-500 dark:text-stone-400 mt-1">Menjalani proses belajar dan berkarya dengan kesadaran penuh.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kotak Motto Hidup (Blockquote Elegan) -->
+                <div class="relative rounded-2xl bg-gradient-to-br from-terracotta-50/90 via-amber-50/60 to-stone-100/80 dark:from-stone-800/90 dark:via-stone-800/60 dark:to-stone-900/90 p-6 sm:p-7 border border-terracotta-200/60 dark:border-stone-700/80 shadow-inner">
+                    <!-- Ikon Tanda Kutip Dekoratif -->
+                    <div class="absolute top-4 right-5 text-terracotta-500/20 dark:text-terracotta-400/15 pointer-events-none">
+                        <i data-lucide="quote" class="w-12 h-12"></i>
+                    </div>
+
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="w-2 h-2 rounded-full bg-terracotta-500"></span>
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-terracotta-700 dark:text-terracotta-400">
+                            Motto Hidup
+                        </h2>
+                    </div>
+
+                    <blockquote class="relative z-10">
+                        <p class="font-serif italic text-lg sm:text-xl leading-relaxed text-stone-800 dark:text-stone-100">
+                            &ldquo;Hidup sekedar hidup monyet pun hidup, kerja sekedar kerja kerbau pun kerja, hidup itu bukan cuma sekedar.&rdquo;
+                        </p>
+                        <footer class="mt-3 flex items-center gap-2 text-xs sm:text-sm font-medium text-stone-500 dark:text-stone-400">
+                            <span class="w-6 h-px bg-stone-400 dark:bg-stone-600"></span>
+                            <span>Buya Hamka</span>
+                        </footer>
+                    </blockquote>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Notifikasi Toast Interaktif (Pengganti alert) -->
+    <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 z-50">
+        <div class="flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-stone-900 dark:bg-white text-white dark:text-stone-900 shadow-xl text-sm font-medium">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i>
+            <span id="toast-message">NIM berhasil disalin ke papan klip!</span>
+        </div>
+    </div>
+
+    <!-- Footer Sederhana -->
+    <footer class="w-full max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 dark:text-stone-400 relative z-10">
+        <p>&copy; <span id="year"></span> Ibrahim Gathan Ramadhan &bull; Dibuat dengan sentuhan kreativitas.</p>
+    </footer>
+
+    <!-- Script Interaktivitas -->
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Set tahun otomatis di footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Logika Toggle Tema Terang / Gelap
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeText = document.getElementById('theme-text');
+        const htmlElement = document.documentElement;
+
+        // Cek preferensi tema sistem atau localStorage
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeText.textContent = 'Mode Terang';
+        } else {
+            htmlElement.classList.remove('dark');
+            themeText.textContent = 'Mode Gelap';
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            const isDark = htmlElement.classList.contains('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            themeText.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+        });
+
+        // Logika Salin NIM & Notifikasi Toast
+        const copyNimBtn = document.getElementById('copy-nim-btn');
+        const nimValue = document.getElementById('nim-value').textContent.trim();
+        const toast = document.getElementById('toast-notification');
+        const toastMessage = document.getElementById('toast-message');
+        let toastTimeout;
+
+        function showToast(message) {
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+
+        copyNimBtn.addEventListener('click', () => {
+            // Menggunakan textarea sementara + execCommand agar kompatibel di berbagai browser & iframe
+            const tempInput = document.createElement('textarea');
+            tempInput.value = nimValue;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(`NIM (${nimValue}) berhasil disalin!`);
+            } catch (err) {
+                showToast('Gagal menyalin NIM.');
+            }
+            document.body.removeChild(tempInput);
+        });
+    </script>
+</body>
+</html>
